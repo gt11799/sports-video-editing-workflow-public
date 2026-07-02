@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local media and generated edit artifacts.
+*.mp4
+*.mov
+*.MOV
+*.m4v
+*.avi
+*_highlight_candidates/
+review_clips*/
+final_edit*/
+analysis*/
+work_segments*/
+contact_sheets/
+preview.mp4
+highlights.json
+review_manifest.json
+final_manifest.json
+cover*.jpg
+cover*.png
+
+# Local editor / OS files.
+.DS_Store
+.idea/
+.vscode/

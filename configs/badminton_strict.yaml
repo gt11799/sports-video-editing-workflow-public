@@ -1,0 +1,33 @@
+# High-recall badminton highlight candidate selector.
+# Tune thresholds down to select more, up to select less.
+
+sample_interval: 0.5
+pre_roll: 3.0
+post_roll: 3.0
+merge_gap: 5.0
+min_candidate_duration: 2.0
+
+# Percentiles are computed per video. Lower values mean higher recall.
+motion_percentile: 84.0
+audio_percentile: 88.0
+
+# Normalized floor after percentile scaling. Keep low for high recall.
+min_motion_norm: 0.42
+min_audio_norm: 0.35
+score_threshold: 0.92
+
+motion_weight: 0.58
+audio_weight: 0.32
+duration_weight: 0.10
+
+# Contact sheet and preview render settings.
+contact_sheet_rows: 3
+contact_sheet_cols: 3
+contact_sheet_width: 1440
+preview_video_height: 720
+preview_crf: 21
+max_preview_candidates: 80
+
+# Optional: useful when OpenCV is installed in a local tool directory.
+# Example: /path/to/local/python/site-packages
+opencv_extra_path: ""
